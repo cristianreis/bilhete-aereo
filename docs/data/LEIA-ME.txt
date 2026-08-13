@@ -1,0 +1,5 @@
+ARQUIVO EDITÁVEL DE OFERTAS
+
+Use ofertas.json para registrar valores confirmados. Nunca inclua preço sem consulta real.
+Quando precoAPartirDe for null, o site deve exibir “Consulte a melhor tarifa”.
+Preencha atualizadoEm com data e hora da consulta e mantenha origem, tipo, passageiros e bagagem atualizados.

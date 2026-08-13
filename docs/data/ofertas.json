@@ -1,0 +1,54 @@
+[
+  {
+    "origem": "São Paulo",
+    "destino": "Buenos Aires",
+    "regiao": "América do Sul",
+    "tipo": "Ida e volta",
+    "periodo": "Consulte datas flexíveis",
+    "precoAPartirDe": null,
+    "passageiros": 1,
+    "bagagem": "Consultar",
+    "atualizadoEm": null,
+    "imagem": "https://images.unsplash.com/photo-1589909202802-8f4aadce1849?auto=format&fit=crop&w=1000&q=82",
+    "destaque": "Mais procurado"
+  },
+  {
+    "origem": "São Paulo",
+    "destino": "Santiago",
+    "regiao": "América do Sul",
+    "tipo": "Ida e volta",
+    "periodo": "Consulte o melhor período",
+    "precoAPartirDe": null,
+    "passageiros": 1,
+    "bagagem": "Consultar",
+    "atualizadoEm": null,
+    "imagem": "https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1000&q=82",
+    "destaque": "Internacional"
+  },
+  {
+    "origem": "São Paulo",
+    "destino": "Maceió",
+    "regiao": "Brasil",
+    "tipo": "Ida e volta",
+    "periodo": "Datas sob consulta",
+    "precoAPartirDe": null,
+    "passageiros": 1,
+    "bagagem": "Consultar",
+    "atualizadoEm": null,
+    "imagem": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=82",
+    "destaque": "Brasil"
+  },
+  {
+    "origem": "São Paulo",
+    "destino": "Madri",
+    "regiao": "Europa",
+    "tipo": "Ida e volta",
+    "periodo": "Consulte datas flexíveis",
+    "precoAPartirDe": null,
+    "passageiros": 1,
+    "bagagem": "Consultar",
+    "atualizadoEm": null,
+    "imagem": "https://images.unsplash.com/photo-1539037116277-4db20889f2d4?auto=format&fit=crop&w=1000&q=82",
+    "destaque": "Europa"
+  }
+]
